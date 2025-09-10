@@ -1,0 +1,2 @@
+# Intellexa
+AI Study Buddy
